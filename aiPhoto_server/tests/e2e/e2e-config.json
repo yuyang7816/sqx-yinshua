@@ -1,0 +1,33 @@
+{
+  "baseUrl": "http://127.0.0.1:9136/sqx_fast",
+  "timeoutSec": 30,
+  "modules": {
+    "auth": [
+      { "name": "notify-config-public", "method": "GET", "path": "/app/photo/notify/config", "expectCode": 0 },
+      { "name": "recordPage-no-token", "method": "POST", "path": "/app/photo/repair/recordPage", "body": { "page": 1, "limit": 10 }, "expectHttp": 200, "expectBizCode": 401 }
+    ],
+    "home": [
+      { "name": "home-cases", "method": "GET", "path": "/app/photo/home/cases", "expectCode": 0 },
+      { "name": "home-config", "method": "GET", "path": "/app/photo/home/config", "expectCode": 0 },
+      { "name": "service-list", "method": "POST", "path": "/app/photo/service/list", "body": {}, "expectCode": 0 }
+    ],
+    "address": [
+      { "name": "address-list", "method": "POST", "path": "/app/base/user/address/list", "body": { "page": 1, "limit": 20 }, "expectCode": 0, "auth": true }
+    ],
+    "notify": [
+      { "name": "notify-unread", "method": "GET", "path": "/app/photo/notify/unread/count", "expectCode": 0, "auth": true },
+      { "name": "notify-list", "method": "POST", "path": "/app/photo/notify/list", "body": { "page": 1, "limit": 20 }, "expectCode": 0, "auth": true }
+    ],
+    "repair": [
+      { "name": "record-page", "method": "POST", "path": "/app/photo/repair/recordPage", "body": { "page": 1, "limit": 20 }, "expectCode": 0, "auth": true, "maxMs": 3000 },
+      { "name": "order-page", "method": "POST", "path": "/app/photo/order/page", "body": { "page": 1, "limit": 10 }, "expectCode": 0, "auth": true }
+    ],
+    "wallet": [
+      { "name": "wallet-page", "method": "POST", "path": "/app/userWalletTransaction/page", "body": { "page": 1, "limit": 10 }, "expectCode": 0, "auth": true }
+    ],
+    "user": [
+      { "name": "user-info", "method": "GET", "path": "/app/base/user/info", "expectCode": 0, "auth": true },
+      { "name": "dashboard", "method": "GET", "path": "/app/photo/user/dashboard", "expectCode": 0, "auth": true }
+    ]
+  }
+}

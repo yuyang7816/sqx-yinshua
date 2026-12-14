@@ -1,0 +1,332 @@
+{
+	"easycom": {
+		"autoscan": true,
+		// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "时光修复馆",
+				"navigationBarBackgroundColor": "#f7f1e7"
+			}
+		},
+		{
+			"path": "pages/my/my",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationBarBackgroundColor": "#f7f1e7"
+			}
+		},
+		{
+			"path": "pages/msg/msg",
+			"style": {
+				"navigationBarTitleText": "修复",
+				"navigationBarBackgroundColor": "#f7f1e7"
+			}
+		},
+		{
+			"path": "pages/webView/webView",
+			"style": {
+				"navigationBarTitleText": ""
+			}
+		}
+	],
+	"subPackages": [{
+		"root": "package",
+		"pages": [{
+				"path": "repair/progress",
+				"style": {
+					"navigationBarTitleText": "修复进度",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "repair/result",
+				"style": {
+					"navigationBarTitleText": "修复结果",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "repair/print-order",
+				"style": {
+					"navigationBarTitleText": "冲印下单",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "repair/print-batch-order",
+				"style": {
+					"navigationBarTitleText": "合并冲印",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "repair/invite",
+				"style": {
+					"navigationBarTitleText": "邀请好友",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "auth/login",
+				"style": {
+					"navigationBarTitleText": "手机号登录",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "auth/register",
+				"style": {
+					"navigationBarTitleText": "手机号注册",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "auth/forgot-password",
+				"style": {
+					"navigationBarTitleText": "忘记密码",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/profile",
+				"style": {
+					"navigationBarTitleText": "用户信息",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/order",
+				"style": {
+					"navigationBarTitleText": "我的订单",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/order-detail",
+				"style": {
+					"navigationBarTitleText": "订单详情",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/logistics",
+				"style": {
+					"navigationBarTitleText": "物流查询",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/history",
+				"style": {
+					"navigationBarTitleText": "修复记录",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/invite-friends",
+				"style": {
+					"navigationBarTitleText": "邀请好友",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/vip",
+				"style": {
+					"navigationBarTitleText": "开通会员",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/wallet",
+				"style": {
+					"navigationBarTitleText": "我的钱包",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/payment-records",
+				"style": {
+					"navigationBarTitleText": "资金明细",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/wallet-recharge",
+				"style": {
+					"navigationBarTitleText": "余额充值",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "pay/result",
+				"style": {
+					"navigationBarTitleText": "支付结果",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/wallet-withdraw",
+				"style": {
+					"navigationBarTitleText": "余额提现",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/wallet-withdraw-records",
+				"style": {
+					"navigationBarTitleText": "提现明细",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/print-progress",
+				"style": {
+					"navigationBarTitleText": "冲印进度",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/vip-records",
+				"style": {
+					"navigationBarTitleText": "开通记录",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "user/settings",
+				"style": {
+					"navigationBarTitleText": "设置",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/about",
+				"style": {
+					"navigationBarTitleText": "关于我们",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/change-password",
+				"style": {
+					"navigationBarTitleText": "修改密码",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/address",
+				"style": {
+					"navigationBarTitleText": "地址管理",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "user/address-edit",
+				"style": {
+					"navigationBarTitleText": "新增地址",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "case/detail",
+				"style": {
+					"navigationBarTitleText": "案例详情",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "service/customer",
+				"style": {
+					"navigationBarTitleText": "在线客服",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "service/agreement",
+				"style": {
+					"navigationBarTitleText": "隐私与协议",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "service/help",
+				"style": {
+					"navigationBarTitleText": "帮助中心",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "service/feedback",
+				"style": {
+					"navigationBarTitleText": "意见反馈",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			},
+			{
+				"path": "service/chat-list",
+				"style": {
+					"navigationBarTitleText": "消息通知",
+					"navigationBarBackgroundColor": "#f7f1e7"
+				}
+			},
+			{
+				"path": "service/chat",
+				"style": {
+					"navigationBarTitleText": "在线客服",
+					"navigationBarBackgroundColor": "#f7f1e7",
+					"enablePullDownRefresh": true
+				}
+			}
+		]
+	}],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "AI照片修复",
+		"navigationBarBackgroundColor": "#f7f1e7",
+		"backgroundColor": "#f7f1e7",
+		"h5": {
+			"titleNView": false
+		}
+	},
+	"tabBar": {
+		"color": "#9da3af",
+		"selectedColor": "#d5b98d",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/image/tabbar/index.png",
+			"selectedIconPath": "static/image/tabbar/index_.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/msg/msg",
+			"iconPath": "static/image/tabbar/xf.png",
+			"selectedIconPath": "static/image/tabbar/xf_.png",
+			"text": "修复"
+		}, {
+			"pagePath": "pages/my/my",
+			"iconPath": "static/image/tabbar/my.png",
+			"selectedIconPath": "static/image/tabbar/my_.png",
+			"text": "我的"
+		}]
+	},
+	"uniIdRouter": {}
+}

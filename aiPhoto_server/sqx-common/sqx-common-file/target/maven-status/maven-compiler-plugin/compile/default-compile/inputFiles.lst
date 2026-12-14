@@ -1,0 +1,11 @@
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\config\FileAutoConfiguration.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\domain\UploadParam.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\domain\UploadRes.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\enums\FileError.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\enums\StorageTypeEnum.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\factory\FileStorageFactory.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\storage\AliOssFileStorage.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\storage\BTLocalFileStorage.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\storage\IFileStorage.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\storage\LocalFileStorage.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-file\src\main\java\com\sqx\common\file\utils\FileUtil.java

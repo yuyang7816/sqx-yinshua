@@ -1,0 +1,11 @@
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\config\WebSocketAutoConfiguration.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\config\WebSocketConfig.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\constants\WebSocketConstants.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\domain\MessageDto.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\enums\MessageTypeEnum.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\event\MessageEvent.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\handler\ICustomMessageHandler.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\handler\WebSocketHandler.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\holder\WebSocketSessionHolder.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\interceptor\WebSocketInterceptor.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-websocket\src\main\java\com\sqx\common\websocket\utils\WebSocketUtils.java

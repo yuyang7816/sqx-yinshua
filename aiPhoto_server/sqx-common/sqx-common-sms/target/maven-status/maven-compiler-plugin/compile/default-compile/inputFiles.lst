@@ -1,0 +1,10 @@
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\config\SmsAutoConfiguration.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\domain\ConvertPhone.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\enums\SmsError.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\enums\SmsProviderEnum.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\factory\SmsFactory.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\provider\AliyunSmsProvider.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\provider\DXBSmsProvider.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\provider\ISmsProvider.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\provider\TencentSmsProvider.java
+D:\ideaproject\aixiangcexiufu\sqx-common\sqx-common-sms\src\main\java\com\sqx\common\sms\SmsService.java
